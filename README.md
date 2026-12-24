@@ -1,0 +1,1 @@
+# rajol-mak-config
